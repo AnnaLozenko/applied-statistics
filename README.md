@@ -30,7 +30,6 @@ Each problem includes Python code, visualisations, statistical results, and inte
 ## Repository Structure
 
 ```
-
 ├── problems.ipynb      # Main assignment notebook
 ├── requirements.txt    # Python dependencies
 ├── AGENTS.md           # Project guidance
@@ -44,7 +43,7 @@ Each problem includes Python code, visualisations, statistical results, and inte
 
 ```bash
 git clone https://github.com/AnnaLozenko/applied-statistics.git
-cd REPOSITORY
+cd applied-statistics
 ```
 
 ### 2. Install dependencies
