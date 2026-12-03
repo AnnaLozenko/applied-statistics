@@ -24,12 +24,13 @@ Each problem includes Python code, visualisations, statistical results, and inte
 - NumPy
 - pandas
 - Matplotlib
-- Seaborn
 - SciPy
 
 ## Repository Structure
 
 ```
+├── data                 # Contains the Iris dataset
+    ├── iris.csv
 ├── problems.ipynb      # Main assignment notebook
 ├── requirements.txt    # Python dependencies
 ├── AGENTS.md           # Project guidance
