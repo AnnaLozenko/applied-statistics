@@ -25,6 +25,7 @@ Each problem includes Python code, visualisations, statistical results, and inte
 - pandas
 - Matplotlib
 - SciPy
+- Seaborn
 
 ## Repository Structure
 
@@ -72,6 +73,6 @@ The Iris dataset contains 150 observations, with 50 flowers from each species. E
 - Petal length (cm)
 - Petal width (cm)
 
-The dataset is sourced from the [Seaborn Data repository](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv).
+
 
 
