@@ -10,7 +10,7 @@ The analysis uses the **Iris dataset** (150 flowers across three species: *Iris 
 
 1. **Exploring Petal Length:** Evaluates the overall and species-specific distributions of `petal_length` using descriptive statistics, density histograms with superimposed normal curves, and formal Shapiro–Wilk normality tests.  
 
-2. **Correlation Between Petal Length and Petal Width:** Quantifies the linear relationship between `petal_length` and `petal_width` across all flowers and within each species using Pearson's *r*, and scatter plots with least-squares regression lines, highlighting subgroup aggregation bias.  
+2. **Correlation Between Petal Length and Petal Width:** Quantifies the linear relationship between `petal_length` and `petal_width` across all flowers and within each species using Pearson's *r* and scatter plots with least-squares regression lines, highlighting subgroup aggregation bias.  
 
 3. **Comparing Species Using t-Tests:** Performs pairwise two-sided Welch's independent-samples *t*-tests across all species pairs for both `petal_length` and `petal_width` at α = 0.05.  
 
@@ -27,18 +27,18 @@ Each problem includes Python code, visualisations, statistical results, and inte
 
 ## Technologies Used
 
-- Python
-- Jupyter Notebook
-- NumPy
-- pandas
-- Matplotlib
-- SciPy
-- Seaborn
+- **Python**: core programming language used for all data processing and statistical analysis.
+- **Jupyter Notebook**: interactive notebook environment combining narrative explanations, executable Python code, and inline plots.
+- **NumPy**: fast numerical array operations and mathematical utilities.
+- **pandas**: tabular data loading, filtering, grouping, and summary tables.
+- **Matplotlib**: low-level plotting library used to build histograms, normal curves, and figure layouts.
+- **SciPy(`scipy.stats`)**:  probability distributions and statistical tests.
+- **Seaborn**: statistical visualisation library built on Matplotlib for scatter plots and linear regression fits.
 
 
 ## Repository Structure
 
-````text
+```text
 applied-statistics/
 ├── data/
 │   └── iris.csv        # Local copy of the Iris dataset (150 rows)
@@ -47,7 +47,7 @@ applied-statistics/
 ├── AGENTS.md           # Assessment AI usage guidelines
 ├── .gitignore          # Files excluded from version control
 └── README.md           # Project documentation and setup guide
-````
+```
 
 ## Getting Started
 
@@ -85,7 +85,6 @@ The **Iris dataset** contains 150 observations (50 flowers per species: *setosa*
 
 A local copy (~4 KB) is stored in `data/iris.csv` so the notebook executes reliably offline without requiring additional downloads. It is sourced directly from the [Seaborn Data repository](https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv).
 
-## End
 
 
 
