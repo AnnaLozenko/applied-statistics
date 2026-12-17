@@ -32,7 +32,7 @@ Each problem includes Python code, visualisations, statistical results, and inte
 - **NumPy**: fast numerical array operations and mathematical utilities.
 - **pandas**: tabular data loading, filtering, grouping, and summary tables.
 - **Matplotlib**: low-level plotting library used to build histograms, normal curves, and figure layouts.
-- **SciPy(`scipy.stats`)**:  probability distributions and statistical tests.
+- **SciPy (`scipy.stats`)**: probability distributions and statistical tests.
 - **Seaborn**: statistical visualisation library built on Matplotlib for scatter plots and linear regression fits.
 
 
@@ -43,7 +43,7 @@ applied-statistics/
 ├── data/
 │   └── iris.csv        # Local copy of the Iris dataset (150 rows)
 ├── problems.ipynb      # Main analysis notebook (Problems 1–4)
-├── requirements.txt    # Pinned Python package dependencies
+├── requirements.txt    # Python package dependencies
 ├── AGENTS.md           # Assessment AI usage guidelines
 ├── .gitignore          # Files excluded from version control
 └── README.md           # Project documentation and setup guide
